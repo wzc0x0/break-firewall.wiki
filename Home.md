@@ -1,1 +1,1 @@
-[NetSpeed](https://github.com/chiakge/Linux-NetSpeed) 多个vps加速方式脚本
+[NetSpeed](https://github.com/chiakge/Linux-NetSpeed) 多个vps加速方式脚本（openvz bbr系列都是跪的!）
